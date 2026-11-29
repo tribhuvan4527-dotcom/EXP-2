@@ -54,11 +54,7 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 6. After tabulating all the readings, the load is brought to its initial position.
 7. The motor is switched off using DPST switch 1 after bringing all the rheostats to their initial positions.
 
-## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
-
-**Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
 ## SIMULATION USING VIRTUAL LAB (IIT ROORKEE)
 
@@ -66,15 +62,15 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[<img width="1267" height="556" alt="image" src="https://github.com/user-attachments/assets/729d739c-cde5-469d-b45f-7ff3a96c54fb" />
- ]*
+*<img width="1267" height="556" alt="image" src="https://github.com/user-attachments/assets/729d739c-cde5-469d-b45f-7ff3a96c54fb" />
+ *
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
 
-*[ <img width="1262" height="555" alt="image" src="https://github.com/user-attachments/assets/4ecbc556-ac32-44c8-bbb2-8507d7b42777" />
- ]*
+* <img width="1262" height="555" alt="image" src="https://github.com/user-attachments/assets/4ecbc556-ac32-44c8-bbb2-8507d7b42777" />
+*
 
 **Figure 3:** Virtual Lab simulation – load test
 
@@ -114,15 +110,15 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ <img width="926" height="452" alt="image" src="https://github.com/user-attachments/assets/bbf9214b-f473-4c3c-b7e5-10f6151f6271" />
- ]*
+* <img width="926" height="452" alt="image" src="https://github.com/user-attachments/assets/bbf9214b-f473-4c3c-b7e5-10f6151f6271" />
+*
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[<img width="1260" height="435" alt="image" src="https://github.com/user-attachments/assets/6dd77171-d0dd-4312-9e75-a277f1c8e1d2" />
-]*
+*<img width="1260" height="435" alt="image" src="https://github.com/user-attachments/assets/6dd77171-d0dd-4312-9e75-a277f1c8e1d2" />
+*
 
 
 
